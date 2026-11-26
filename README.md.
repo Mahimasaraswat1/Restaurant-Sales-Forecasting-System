@@ -1,0 +1,127 @@
+# Restaurant Sales Forecasting and Analytics System Using Machine Learning
+
+An interactive machine learning application that analyzes historical restaurant sales and forecasts sales for the next 14 days using XGBoost and weather data.
+
+## Live Demo
+[Open Restaurant Sales Forecasting Dashboard](https://restaurant-sales-forecasting-system-brq6xuzd3cg9fi73y597yj.streamlit.app/)
+
+## GitHub Repository
+[View Source Code](https://github.com/Mahimasaraswat1/Restaurant-Sales-Forecasting-System)
+
+## Project Overview
+This project helps restaurant businesses understand their historical sales patterns and estimate future sales. It uses machine learning, historical sales records, calendar features, and weather forecasts to generate 14-day sales predictions.
+
+The application provides an interactive Streamlit dashboard for exploring sales trends, viewing forecasts, evaluating model performance, and understanding important prediction features.
+
+## Key Features
+- Historical sales analysis and visualization
+- Interactive restaurant store selection
+- 14-day future sales forecasting
+- XGBoost machine learning model
+- Real-time weather integration using Open-Meteo API
+- Model evaluation using MAE, RMSE, and R²
+- Explainable ML through feature importance
+- Smart, rule-based restaurant business insights
+- Actual vs. predicted sales comparison
+- CSV download for historical and forecast data
+
+## Technology Stack
+- **Programming:** Python
+- **Machine Learning:** XGBoost, Scikit-learn
+- **Data Processing:** Pandas, NumPy
+- **Dashboard:** Streamlit
+- **Visualization:** Plotly
+- **Weather API:** Open-Meteo
+- **Model Storage:** Joblib
+
+## Project Workflow
+1. Load historical restaurant sales data.
+2. Clean and preprocess the dataset.
+3. Perform exploratory data analysis.
+4. Create features such as lag sales, rolling averages, weekends, and holidays.
+5. Train an XGBoost regression model.
+6. Evaluate the model using chronological validation.
+7. Retrieve weather forecasts through the Open-Meteo API.
+8. Generate recursive 14-day sales predictions.
+9. Display results through an interactive dashboard.
+
+## Project Structure
+```text
+Restaurant-Sales-Forecasting-System/
+│
+├── data/
+│   ├── Historical_Sales_Data.xlsx
+│   ├── cleaned_sales_data.xlsx
+│   ├── feature_engineered_data.xlsx
+│   └── city_coordinates.csv
+│
+├── models/
+│   └── Trained store models
+│
+├── notebooks/
+├── src/
+│   ├── train_model.py
+│   ├── forecasting.py
+│   └── weather.py
+│
+├── streamlit/
+│   └── app.py
+│
+├── requirements.txt
+└── README.md
+```
+
+## Installation and Setup
+
+Clone the repository:
+
+```bash
+git clone https://github.com/Mahimasaraswat1/Restaurant-Sales-Forecasting-System.git
+```
+
+Move into the project folder:
+
+```bash
+cd Restaurant-Sales-Forecasting-System
+```
+
+Install dependencies:
+
+```bash
+pip install -r requirements.txt
+```
+
+Run the application:
+
+```bash
+python -m streamlit run streamlit/app.py
+```
+
+## Dataset
+The project uses historical restaurant sales data covering outlets in the United States. Weather information is retrieved using the Open-Meteo API based on store city coordinates.
+
+## Model Evaluation
+The XGBoost model is evaluated using:
+- Mean Absolute Error (MAE)
+- Root Mean Squared Error (RMSE)
+- R² Score
+
+Actual evaluation results are displayed in the dashboard.
+
+## Future Improvements
+- Compare multiple machine learning algorithms.
+- Improve forecasting accuracy with additional external factors.
+- Add automated model retraining.
+- Introduce more advanced explainability methods.
+- Expand business analytics and reporting features.
+
+## Author
+**Mahima Saraswat**
+
+B.Tech Computer Science and Engineering
+
+[GitHub Profile](https://github.com/Mahimasaraswat1)
+
+---
+
+*Developed as a machine learning and data analytics project.*
